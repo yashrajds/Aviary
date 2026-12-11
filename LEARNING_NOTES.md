@@ -13,4 +13,4 @@ Aviary models aircraft sizing and missions in software, then uses multidisciplin
 3. Change one documented input within a sensible range and compare outputs.
 4. Record assumptions, units, and solver settings so the result is reproducible.
 
-**Status:** study plan; no aircraft analysis results claimed. Next, I’ll read the contribution guide and inspect the tests around the example I can reproduce.
+**Status:** study plan; no aircraft analysis results claimed. Next, I’ll start with the documented examples, then inspect the model tests around a case I can reproduce.
