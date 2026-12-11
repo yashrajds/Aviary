@@ -1,5 +1,7 @@
 # Aviary: NASA's aircraft design tool
 
+> **Personal learning fork:** [OpenMDAO/Aviary](https://github.com/OpenMDAO/Aviary) is the upstream project. See [my learning notes](LEARNING_NOTES.md); the aircraft-analysis code remains upstream work.
+
 Aviary is an aircraft analysis, design, and optimization tool built on top of the Python-based optimization framework [OpenMDAO](https://github.com/OpenMDAO/OpenMDAO). 
 Aviary incorporates aircraft sizing equations from its predecessors [GASP (General Aviation Synthesis Program)](https://ntrs.nasa.gov/api/citations/19810010563/downloads/19810010563.pdf) and [FLOPS (Flight Optimization System)](https://software.nasa.gov/software/LAR-18934-1).
 There are two options for the mission analysis portion of this code, a two-degrees-of-freedom (2DOF) approach, and an energy-state approach.
